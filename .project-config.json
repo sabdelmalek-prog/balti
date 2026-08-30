@@ -1,0 +1,45 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "db",
+    "server",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://uBFtM6tuLDrQP7g.170f8dd45206:3jp6l6BZrP9RKB8ixR5S@gateway03.us-east-1.prod.aws.tidbcloud.com:4000/dGeFLZjLJvYMxT3qM7vb3Z?ssl={\"rejectUnauthorized\":true}",
+    "DRIZZLE_DATABASE_URL": "mysql://uBFtM6tuLDrQP7g.170f8dd45206:3jp6l6BZrP9RKB8ixR5S@gateway03.us-east-1.prod.aws.tidbcloud.com:4000/dGeFLZjLJvYMxT3qM7vb3Z?ssl={\"rejectUnauthorized\":true}",
+    "MANUS_WEBDEV_PROJECT_ID": "dGeFLZjLJvYMxT3qM7vb3Z"
+  },
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/dGeFLZjLJvYMxT3qM7vb3Z.git",
+    "expiration": "2026-08-27T10:32:37.925Z",
+    "token": "art_v2_x_ed07abf23b1e86f952cfd62bfdd2477fadd8db5a?expires=1787826757",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "wedding-rental-platform",
+  "path": "/home/ubuntu/wedding-rental-platform",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "S7HjqBZPcYma9NSvCRQWpB",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "U3r7v35BHLFCXmHUE328ow",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "سيف الاسلام مصعب",
+    "OWNER_OPEN_ID": "GaZJhjoVXtWiVeCuNzoeTo",
+    "SUPABASE_SERVICE_ROLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhwemtjZnFyY2JzdmtrZGNyZ2JnIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NzczOTk0NSwiZXhwIjoyMTAzMzE1OTQ1fQ.GqVq37yuagaUgBrizmRyVAkVMgNOpEIZAnOuiw4xCfU",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "82f6e3ef-9b8a-45b8-9d2d-0d596a2b4236",
+    "VITE_APP_ID": "dGeFLZjLJvYMxT3qM7vb3Z",
+    "VITE_APP_LOGO": "https://files.manuscdn.com/user_upload_by_module/web_dev_logo/310519663882973390/BJnNpfsiVrXCNFLD.png",
+    "VITE_APP_TITLE": "إطلالة | إدارة تأجير بدل الأعراس",
+    "VITE_FRONTEND_FORGE_API_KEY": "Nmr8aafi3A5YM4kMq6yvu2",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im",
+    "VITE_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhwemtjZnFyY2JzdmtrZGNyZ2JnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc3Mzk5NDUsImV4cCI6MjEwMzMxNTk0NX0.lFxR6cF4GIQ18Ug49Q667qxuQx5KOKEG1nrJhg4PIhE",
+    "VITE_SUPABASE_URL": "https://xpzkcfqrcbsvkkdcrgbg.supabase.co"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
